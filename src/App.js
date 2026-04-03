@@ -1,25 +1,24 @@
-import logo from './logo.svg';
 import './App.css';
+import About from "./screens/About"
+import Contact from "./screens/Contact"
+import Register from "./screens/Register"
+import UserList from "./screens/UserList"
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      {/* <About />
+    <Contact /> */}
+      <Register />
+      {/* <UserList /> */}
     </div>
   );
 }
 
 export default App;
+
+// Screens and Components -
+// ./Current Directory
+// ../ To move to a directory above
+
+
